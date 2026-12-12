@@ -1,8 +1,13 @@
+use lib_core::Day;
+
+mod day01;
+
 pub fn run_input(day: usize) {
     println!("=== Running DAY {:02} ===", day);
 
     let file = format!("lib-2026/inputs/day{:02}.txt", day);
     match day {
+        1 => day01::Day01::run(&file),
         _ => println!("unknown day"),
     };
 }
