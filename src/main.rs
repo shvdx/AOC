@@ -45,6 +45,7 @@ fn run_input(InputEvent { day, year }: InputEvent) {
     match year {
         2024 => lib_2024::run_input(day),
         2025 => lib_2025::run_input(day),
+        2026 => lib_2026::run_input(day),
         _ => println!("Unknown year: {year}"),
     };
 }
@@ -65,6 +66,7 @@ fn download_input(InputEvent { day, year }: InputEvent) {
         match year {
             2024 => lib_2024::save_input(text, day),
             2025 => lib_2025::save_input(text, day),
+            2026 => lib_2026::save_input(text, day),
             _ => println!("Unknown year input: {year}"),
         };
     } else {
