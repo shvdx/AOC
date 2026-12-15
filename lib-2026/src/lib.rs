@@ -4,6 +4,7 @@ mod day01;
 mod day02;
 mod day03;
 mod day04;
+mod day05;
 
 pub fn run_input(day: usize) {
     println!("=== Running DAY {:02} ===", day);
@@ -14,6 +15,7 @@ pub fn run_input(day: usize) {
         2 => day02::Day02::run(&file),
         3 => day03::Day03::run(&file),
         4 => day04::Day04::run(&file),
+        5 => day05::Day05::run(&file),
         _ => println!("unknown day"),
     };
 }
